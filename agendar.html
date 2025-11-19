@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Agendar - Ramonzin Barber</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="favicon.ico.png" type="image/x-icon">
+</head>
+<body>
+<header>
+    <nav>
+        <div class="brand">Ramonzin Barber</div>
+        <a href="index.html">Home</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="agendar.html">Agendar</a>
+        <a href="admin.html">Painel</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Agendar Horário</h1>
+
+    <div class="card">
+        <div class="form-grid">
+            <div>
+                <label for="nome" class="meta">Nome</label>
+                <input id="nome" type="text" placeholder="Seu nome completo">
+            </div>
+
+            <div>
+                <label for="telefone" class="meta">Telefone / WhatsApp</label>
+                <input id="telefone" type="tel" placeholder="(00) 9 9999-9999">
+            </div>
+
+            <div class="full">
+                <label for="servico" class="meta">Serviço</label>
+                <select id="servico">
+                    <option value="">Selecione o serviço</option>
+                    <option value="Corte">Corte Masculino</option>
+                    <option value="Barba + Corte">Barba + Corte</option>
+                    <option value="Sombrancelha">Sombrancelha</option>
+                    <option value="Pezinho">Pezinho</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="data" class="meta">Data</label>
+                <input id="data" type="date">
+            </div>
+
+            <div>
+                <label for="hora" class="meta">Hora</label>
+                <input id="hora" type="time">
+            </div>
+
+            <div class="full">
+                <button class="btn" onclick="salvarAgendamento()">Confirmar Agendamento</button>
+                <button class="btn secondary" onclick="window.location.href='index.html'">Voltar</button>
+            </div>
+        </div>
+    </div>
+</main>
+</body>
+</html>
